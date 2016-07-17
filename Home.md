@@ -6,6 +6,6 @@ Doglang - язык программирования для собак основ
 * [Стек](https://github.com/alxmamaev/Doglang/wiki/Стек)
 * [Данные](https://github.com/alxmamaev/Doglang/wiki/Данные)
 * [Операции ввода/вывода](https://github.com/alxmamaev/Doglang/wiki/Операции-ввода-вывода)
-* Перемещение данных
+* [Перемещение данных](https://github.com/alxmamaev/Doglang/wiki/Перемещение-данных)
 * [Математические операции](https://github.com/alxmamaev/Doglang/wiki/Математические-операции)
 * Цикл
