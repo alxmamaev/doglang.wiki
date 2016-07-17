@@ -8,4 +8,5 @@ Doglang - язык программирования для собак основ
 * [Операции ввода/вывода](https://github.com/alxmamaev/Doglang/wiki/Операции-ввода-вывода)
 * [Перемещение данных](https://github.com/alxmamaev/Doglang/wiki/Перемещение-данных)
 * [Математические операции](https://github.com/alxmamaev/Doglang/wiki/Математические-операции)
-* Цикл
+* [Цикл](https://github.com/alxmamaev/Doglang/wiki/Цикл)
+* [Виды ошибок](https://github.com/alxmamaev/Doglang/wiki/Виды-ошибок)
